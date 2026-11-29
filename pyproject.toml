@@ -10,7 +10,7 @@ readme = "README.md"
 license = "MIT"
 requires-python = ">=3.12"
 authors = [
-    { name = "Jerry0022", email = "noreply@github.com" },
+    { name = "JerryT2T", email = "noreply@github.com" },
 ]
 keywords = ["home-assistant", "custom-component", "add-on", "integration"]
 classifiers = [
@@ -25,8 +25,8 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/Jerry0022/homeassistant-customapps"
-Repository = "https://github.com/Jerry0022/homeassistant-customapps"
+Homepage = "https://github.com/JerryT2T/homeassistant-customapps"
+Repository = "https://github.com/JerryT2T/homeassistant-customapps"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/ha_customapps"]

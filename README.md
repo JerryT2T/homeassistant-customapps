@@ -1,5 +1,7 @@
 # ha-customapps
 
+**Version: 0.3.0**
+
 Shared framework for building Home Assistant custom integrations, companion add-ons, and sidebar dashboard panels.
 
 Eliminates boilerplate by providing production-ready building blocks for the patterns every HA custom app needs: update notifications, encrypted credential storage, sidebar panels, version management, and CI/CD workflows.
@@ -266,7 +268,7 @@ For projects that can't use pip dependencies, copy individual files:
 ### Option C: Git submodule
 
 ```bash
-git submodule add https://github.com/Jerry0022/homeassistant-customapps.git lib/ha-customapps
+git submodule add https://github.com/JerryT2T/homeassistant-customapps.git lib/ha-customapps
 ```
 
 ## Icon handling
