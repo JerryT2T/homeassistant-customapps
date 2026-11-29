@@ -266,7 +266,7 @@ For projects that can't use pip dependencies, copy individual files:
 ### Option C: Git submodule
 
 ```bash
-git submodule add https://github.com/Jerry0022/homeassistant-customapps.git lib/ha-customapps
+git submodule add https://github.com/JerryT2T/homeassistant-customapps.git lib/ha-customapps
 ```
 
 ## Icon handling
