@@ -1,5 +1,7 @@
 # ha-customapps
 
+**Version: 0.3.0**
+
 Shared framework for building Home Assistant custom integrations, companion add-ons, and sidebar dashboard panels.
 
 Eliminates boilerplate by providing production-ready building blocks for the patterns every HA custom app needs: update notifications, encrypted credential storage, sidebar panels, version management, and CI/CD workflows.
